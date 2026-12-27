@@ -10,7 +10,7 @@ Founder of [UMBFY Technologies LLP](https://umbfy.com) · India
 
 ## About me
 
-I'm a software engineer and consultant with 8+ years of experience building, modernising and maintaining enterprise applications and digital platforms.
+I'm a software engineer and consultant with 11+ years of experience building, modernising and maintaining enterprise applications and digital platforms.
 
 I specialise in Umbraco CMS and the Microsoft .NET ecosystem, with a focus on scalable architecture, secure integrations, maintainable code and practical solutions to business problems.
 
@@ -71,6 +71,11 @@ My current product development includes:
 - **AI Content Studio** — AI-assisted content creation and editorial workflows.
 
 These products are at different stages of development and release preparation.
+
+## Featured work
+
+- [UMBFY Umbraco Ecosystem](https://github.com/UMBFY/UMBFY.Umbraco.Ecosystem) — reusable Umbraco products and extensions.
+- [Umbraco CMS contributions](https://github.com/umbraco/Umbraco-CMS/pulls?q=is%3Apr+author%3Aharikrishna43) — framework fixes and community contributions.
 
 ## Open source & community
 
