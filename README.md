@@ -2,7 +2,7 @@
 
 **Senior Full-Stack .NET & Umbraco Consultant | Software Architecture | Product Engineering**
 
-Founder of [UMBFY Technologies LLP](https://umbfy.com) · India
+Building products and digital platforms for [UMBFY Technologies LLP](https://umbfy.com) · India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/harikrishna-parmar/)
 [![UMBFY](https://img.shields.io/badge/UMBFY-Website-142B49?style=flat-square)](https://umbfy.com)
@@ -14,7 +14,7 @@ I'm a software engineer and consultant with 11+ years of experience building, mo
 
 I specialise in Umbraco CMS and the Microsoft .NET ecosystem, with a focus on scalable architecture, secure integrations, maintainable code and practical solutions to business problems.
 
-Through UMBFY, I'm also building reusable software products and developer tools that simplify digital platform development and content management.
+For UMBFY, I'm also building reusable software products and developer tools that simplify digital platform development and content management.
 
 ## Areas of expertise
 
